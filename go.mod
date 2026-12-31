@@ -1,6 +1,6 @@
 module github.com/tsaikd/golasticdump/v7
 
-go 1.21
+go 1.25.0
 
 require (
 	github.com/mattn/go-isatty v0.0.20
@@ -9,7 +9,7 @@ require (
 	github.com/spf13/cobra v1.7.0
 	github.com/stretchr/testify v1.8.4
 	github.com/tsaikd/KDGoLib v0.0.0-20211113074651-c6ea6ab4ee08
-	golang.org/x/sync v0.4.0
+	golang.org/x/sync v0.21.0
 	gopkg.in/cheggaaa/pb.v1 v1.0.28
 )
 
@@ -42,7 +42,7 @@ require (
 	go.uber.org/multierr v1.11.0 // indirect
 	golang.org/x/exp v0.0.0-20231006140011-7918f672742d // indirect
 	golang.org/x/sys v0.13.0 // indirect
-	golang.org/x/text v0.13.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	gopkg.in/ini.v1 v1.67.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
